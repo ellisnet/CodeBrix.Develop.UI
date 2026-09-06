@@ -30,7 +30,7 @@
          Microsoft.Testing.Platform.MSBuild stays at the v1-compiled 1.9.1.
          Both flavours are the same stable 3.2.2 release - this is not a
          prerelease or a downgrade. -->
-    <PackageReference Include="xunit.v3.mtp-v2" Version="3.2.2" />
+    <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.0" />
     <!-- Code coverage: this project uses the Microsoft.Testing.Platform-native
          coverage extension rather than the CodeBrix family's usual
          coverlet.collector. coverlet.collector is a VSTest DATA COLLECTOR - it
@@ -53,8 +53,8 @@
          asset flags. MTP generates a SelfRegisteredExtensions.cs that calls
          into the extension's API, so it needs the "compile" assets that
          coverlet's PrivateAssets/IncludeAssets pattern deliberately withheld. -->
-    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.9.0" />
-    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.164.180" />
+    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.0" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.248.1071" />
   </ItemGroup>
 
   <ItemGroup>
