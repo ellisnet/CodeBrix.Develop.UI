@@ -1,10 +1,11 @@
 using System.Runtime.CompilerServices;
-using Xunit;
+using Xunit.Sdk;
+using Xunit.v3;
 
 // GTK and the GObject type system are single-threaded: running test classes
 // in parallel corrupts native state (Gtk-CRITICAL assertions). Everything in
 // this assembly runs sequentially.
-[assembly: CollectionBehavior(DisableTestParallelization = true)]
+[assembly: Parallelization(Mode = ParallelMode.None)]
 
 namespace CodeBrix.Develop.UI.Tests;
 

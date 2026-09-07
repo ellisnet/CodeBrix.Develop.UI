@@ -214,7 +214,7 @@ CodeBrix family, none of which should be "simplified" away:
     redistributed by the package.
 
 Test-assembly parallelization is DISABLED (an assembly-level
-`[CollectionBehavior(DisableTestParallelization = true)]` in
+`[Parallelization(Mode = ParallelMode.None)]` in
 ModuleInitialization.cs): GTK and the GObject type system are single-threaded,
 and parallel test classes corrupt native state. ModuleInitialization.cs also
 runs `GtkSource.Module.Initialize()` (which cascades through the whole

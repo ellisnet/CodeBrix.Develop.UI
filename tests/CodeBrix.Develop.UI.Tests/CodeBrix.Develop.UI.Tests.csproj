@@ -18,17 +18,16 @@
          xunit.runner.visualstudio) are intentionally absent: MTP ignores
          them and warns (MTP0001) when they are present. -->
     <!-- NOTE the package id: "xunit.v3.mtp-v2", not plain "xunit.v3". xunit ships
-         two parallel flavours of the same 3.2.2 release - the default "xunit.v3"
-         binds to Microsoft.Testing.Platform v1 (it pulls xunit.v3.core.mtp-v1 ->
-         MTP 1.9.1), while "xunit.v3.mtp-v2" binds to the MTP v2 line (MTP 2.0.2).
-         Microsoft.Testing.Extensions.CodeCoverage 18.9.0 requires MTP 2.3.0, and
-         mixing the two majors throws at startup:
+         two parallel flavours of every release - the default "xunit.v3" binds to
+         Microsoft.Testing.Platform v1 (it pulls xunit.v3.core.mtp-v1), while
+         "xunit.v3.mtp-v2" binds to the MTP v2 line. Microsoft.Testing.Extensions.CodeCoverage
+         requires MTP v2, and mixing the two majors throws at startup:
              System.TypeLoadException: Could not load type
              'Microsoft.Testing.Platform.Extensions.TestHost.IDataConsumer'
              from assembly 'Microsoft.Testing.Platform, Version=2.3.0.0'
-         because NuGet unifies Microsoft.Testing.Platform up to 2.3.0 while
-         Microsoft.Testing.Platform.MSBuild stays at the v1-compiled 1.9.1.
-         Both flavours are the same stable 3.2.2 release - this is not a
+         because NuGet unifies Microsoft.Testing.Platform up to the v2 line while
+         Microsoft.Testing.Platform.MSBuild stays at the v1-compiled build.
+         Both flavours are the same stable xunit.v3 release - this is not a
          prerelease or a downgrade. -->
     <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.0" />
     <!-- Code coverage: this project uses the Microsoft.Testing.Platform-native
