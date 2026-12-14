@@ -53,7 +53,7 @@
          into the extension's API, so it needs the "compile" assets that
          coverlet's PrivateAssets/IncludeAssets pattern deliberately withheld. -->
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.0" />
-    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.248.1071" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.335.145" />
   </ItemGroup>
 
   <ItemGroup>
